@@ -4,12 +4,15 @@
     "serve": "govuk-prototype-kit serve",
     "start": "govuk-prototype-kit start"
   },
+  "overrides": {
+    "universal-analytics": "0.5.3"
+  },
   "dependencies": {
     "@govuk-prototype-kit/common-templates": "2.0.1",
-    "@govuk-prototype-kit/step-by-step": "2.2.3",
+    "@govuk-prototype-kit/step-by-step": "3.0.0",
     "@govuk-prototype-kit/task-list": "2.0.0",
-    "@ministryofjustice/frontend": "^5.1.3",
-    "govuk-frontend": "5.8.0",
-    "govuk-prototype-kit": "13.16.2"
+    "@ministryofjustice/frontend": "^9.0.0",
+    "govuk-frontend": "6.6.0",
+    "govuk-prototype-kit": "14.0.5"
   }
 }
