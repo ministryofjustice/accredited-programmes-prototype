@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^node -e 'const sass = require\\(\"module\"\\)\\.createRequire\\(require\\.resolve\\(\"govuk-prototype-kit/package\\.json\"\\)\\)\\(\"sass\"\\); sass\\.compileString\\(`@import \"govuk-frontend/dist/govuk/index\"; @import \"@govuk-prototype-kit/step-by-step/sass/step-by-step-navigation\"; @import \"@govuk-prototype-kit/step-by-step/sass/step-by-step-navigation-header\"; @import \"@govuk-prototype-kit/step-by-step/sass/step-by-step-navigation-related\";`, \\{loadPaths: \\[\"node_modules\"\\], logger: sass\\.Logger\\.silent\\}\\); console\\.log\\(\"Step-by-step stylesheets compiled successfully\"\\);'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
